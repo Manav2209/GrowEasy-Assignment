@@ -3,6 +3,12 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target=node",
+    "prod": "bun dist/index.js"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },
@@ -10,7 +16,16 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@google/genai": "^2.11.0",
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
-    "express": "^5.2.1"
+    "@types/multer": "^2.2.0",
+    "cors": "^2.8.6",
+    "csv-parse": "^7.0.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "multer": "^2.2.0",
+    "zod": "^4.4.3"
   }
 }
