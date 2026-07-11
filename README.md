@@ -62,14 +62,14 @@ npm install
 
 ```bash
 cd frontend
-npm run dev
+bun run dev
 ```
 
 ### Backend
 
 ```bash
 cd backend
-npm run dev
+bun run dev
 ```
 
 ## Build
@@ -78,14 +78,14 @@ npm run dev
 
 ```bash
 cd frontend
-npm run build
+bun run build
 ```
 
 ### Backend
 
 ```bash
 cd backend
-npm run build
+bun run build
 ```
 
 ## Environment Variables
