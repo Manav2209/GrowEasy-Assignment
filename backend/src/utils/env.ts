@@ -17,7 +17,7 @@ interface EnvConfig {
 export const env: EnvConfig = {
   PORT: parseInt(process.env.PORT ?? '5000', 10),
   NODE_ENV: (process.env.NODE_ENV ?? 'development') as EnvConfig['NODE_ENV'],
-  GEMINI_API_KEY: process.env.OPENROUTER_API_KEY,
+  GEMINI_API_KEY: process.env.GEMINI_API_KEY,
   BATCH_SIZE: parseInt(process.env.BATCH_SIZE ?? '20', 10),
   MAX_CONCURRENCY: parseInt(process.env.MAX_CONCURRENCY ?? '3', 10),
   CORS_ORIGIN: process.env.CORS_ORIGIN ?? 'http://localhost:3000',
